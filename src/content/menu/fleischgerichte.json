@@ -5,7 +5,6 @@
   "order": 70,
   "hidden": false,
   "kind": "food",
-  "image": "/src/assets/images/categories/fleischgerichte/image.jpg",
   "dishes": [
     {
       "name": "Grillteller",
@@ -221,15 +220,15 @@
       "name": "Schweinemedaillons",
       "description": "Zarte Schweinemedaillons, saftig gebraten und mit einer köstlichen Sauce serviert.",
       "image": "/src/assets/images/dishes/fleischgerichte/dishes/11/image.jpeg",
-      "price": "22",
+      "price": "22,00",
       "allergens": [],
       "tags": [],
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Schweinemedaillons",
+      "name_en": "Pork Medallions",
       "description_en": "Tender pork medallions, pan-seared to perfection and served with a delicious sauce.",
-      "name_nl": "Schweinemedaillons",
+      "name_nl": "Varkensmedaillons",
       "description_nl": "Malse varkensmedaillons, sappig gebakken en geserveerd met een heerlijke saus."
     }
   ]

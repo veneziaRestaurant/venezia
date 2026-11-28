@@ -5,7 +5,6 @@
   "order": 40,
   "hidden": false,
   "kind": "food",
-  "image": "/src/assets/images/categories/nudeln/image.jpg",
   "dishes": [
     {
       "name": "Spaghetti Carbonara",

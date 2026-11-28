@@ -30,7 +30,7 @@ und richtet fehlende Programme selbst ein. Für Entwickler geht weiterhin `npm r
 ### Neue Kategorie
 1. **Kategorien & Gerichte** → **Add** (oben).
 2. Name (DE/EN/NL) und **Reihenfolge** eintragen (10, 20, 30 … – kleinere Zahl = weiter oben).
-3. Art wählen: Speisen oder Getränke. Optional Kategoriebild = Ersatzfoto für Einträge ohne eigenes Foto.
+3. Art wählen: Speisen oder Getränke. Kategoriebild leer lassen: das Banner wird automatisch aus den Gerichtefotos zusammengesetzt (⭐ Empfehlungen zuerst).
 4. Gerichte hinzufügen wie oben → **Speichern** → **Veröffentlichen**.
 5. Ausblenden statt löschen: Häkchen **Kategorie ausblenden**.
 
@@ -38,7 +38,7 @@ und richtet fehlende Programme selbst ein. Für Entwickler geht weiterhin `npm r
 1. Gericht öffnen → **Foto des Gerichts** → **Choose file** → beliebiges Handy-Foto wählen (erscheint neben dem Gericht, halbe Kartenbreite).
 2. **Done** → **Speichern** → **Veröffentlichen**. Größe egal: wird automatisch verkleinert (AVIF/WebP). Ohne Foto: Kategoriebild bzw. Platzhalter.
 3. Ohne Admin: Datei mit Gerichtsnamen in `src/assets/images/dishes/` legen, z. B. `prosciutto.jpg`, `penne-al-tonno.jpg`.
-4. Kategoriebild, Logo, Startbild, Galerie: gleiches Prinzip unter **Restaurant-Daten** bzw. Kategorie.
+4. Logo, Startbild, Galerie: gleiches Prinzip unter **Restaurant-Daten**. Kategorie-Banner passen sich beim Speichern automatisch an neue Fotos an.
 5. Ausverkauft / Empfehlung: Häkchen ⛔ / ⭐ beim Gericht setzen → **Speichern** → **Veröffentlichen**.
 
 ### Preis ändern

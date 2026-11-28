@@ -9,6 +9,7 @@
  */
 import { execFile } from 'node:child_process';
 import { readFileSync } from 'node:fs';
+import { buildBanners } from './build-banners.mjs';
 
 const CONTENT_PATHS = ['src/content', 'src/assets/images'];
 
@@ -43,6 +44,7 @@ async function status(cwd) {
 
 async function publish(cwd) {
   const log = [];
+  await buildBanners({ quiet: true }); // Kategorie-Banner passend zu den aktuellen Fotos
   await git(['add', '-A', '--', ...CONTENT_PATHS], cwd);
   const staged = await git(['diff', '--cached', '--name-only', '--', ...CONTENT_PATHS], cwd);
   if (staged) {
@@ -81,6 +83,14 @@ export default function publishPlugin() {
     apply: 'serve',
     configureServer(server) {
       const cwd = server.config.root;
+      // Kategorie-Banner beim Start und nach jedem Speichern im Admin neu zusammensetzen
+      let timer;
+      const rebuild = () => { clearTimeout(timer); timer = setTimeout(() => buildBanners({ quiet: true }).catch((e) => console.error(e)), 800); };
+      rebuild();
+      server.watcher.on('all', (_ev, file) => {
+        const f = file.replace(/\\/g, '/');
+        if (f.includes('/src/content/menu/') || f.includes('/src/assets/images/dishes/')) rebuild();
+      });
       server.middlewares.use('/__venezia', async (req, res) => {
         try {
           const url = new URL(req.url ?? '/', 'http://localhost');

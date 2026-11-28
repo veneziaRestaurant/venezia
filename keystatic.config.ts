@@ -102,7 +102,7 @@ export default config({
         }),
         image: fields.image({
           label: 'صورة القسم (اختياري)',
-          description: 'تظهر أعلى القسم، وأيضاً بجانب كل صنف ليس له صورة خاصة.',
+          description: 'اتركها فارغة (مُستحسن): يتم تركيب صورة القسم تلقائياً من صور الأصناف (⭐ أولاً). صورة هنا تحل محل التركيب التلقائي.',
           directory: 'src/assets/images/categories',
           publicPath: '/src/assets/images/categories/',
         }),

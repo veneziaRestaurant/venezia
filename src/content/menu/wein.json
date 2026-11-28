@@ -5,7 +5,6 @@
   "order": 130,
   "hidden": false,
   "kind": "drinks",
-  "image": "/src/assets/images/categories/wein/image.jpg",
   "dishes": [
     {
       "name": "Weißer Spritzer",

@@ -5,7 +5,6 @@
   "order": 30,
   "hidden": false,
   "kind": "food",
-  "image": "/src/assets/images/categories/suppen/image.jpg",
   "dishes": [
     {
       "name": "Hausgemachte Rindsuppe",

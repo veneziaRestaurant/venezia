@@ -71,7 +71,7 @@ const hasVegan = menu.some((c) => c.dishes.some((d) => d.tags?.includes('vegan')
 
   <div class="container-x">
     {menu.map((c) => {
-      const img = resolveImage(c.image);
+      const img = resolveImage(c.image) ?? resolveImage(`/src/assets/images/banners/${c.slug}.jpg`);
       const name = loc(c, 'name', lang);
       const note = loc(c, 'note', lang);
       const compact = c.kind === 'drinks';

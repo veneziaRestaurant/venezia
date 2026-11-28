@@ -7,9 +7,10 @@
   "scripts": {
     "dev": "astro dev",
     "admin": "astro dev --open /keystatic",
-    "build": "node scripts/validate-content.mjs && astro build",
+    "build": "node scripts/validate-content.mjs && node scripts/build-banners.mjs && astro build",
     "preview": "astro preview",
-    "check": "node scripts/validate-content.mjs"
+    "check": "node scripts/validate-content.mjs",
+    "banners": "node scripts/build-banners.mjs"
   },
   "engines": {
     "node": ">=20.3.0"

@@ -5,7 +5,6 @@
   "order": 140,
   "hidden": false,
   "kind": "drinks",
-  "image": "/src/assets/images/categories/spirituosen/image.jpg",
   "dishes": [
     {
       "name": "Obstler",

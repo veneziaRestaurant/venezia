@@ -5,7 +5,6 @@
   "order": 10,
   "hidden": false,
   "kind": "food",
-  "image": "/src/assets/images/categories/pizza/image.jpg",
   "note": "Hausgemachte Steinofenpizza · Alle Pizzen enthalten A, C, F, G, P",
   "note_en": "Homemade stone-oven pizza · All pizzas contain A, C, F, G, P",
   "note_nl": "Huisgemaakte steenovenpizza · Alle pizza’s bevatten A, C, F, G, P",
@@ -449,7 +448,7 @@
       "name": "Pizza Burrata",
       "description": "Knuspriger Pizzateig mit Tomatensauce, Burrata, frischen Cherrytomaten, Rucola und Olivenöl.",
       "image": "/src/assets/images/dishes/pizza/dishes/20/image.jpeg",
-      "price": "16",
+      "price": "16,00",
       "allergens": [
         "A",
         "G"
