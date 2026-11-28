@@ -29,7 +29,7 @@
     {
       "day": "we",
       "open": "11:00",
-      "close": "11:00"
+      "close": "22:00"
     },
     {
       "day": "th",
@@ -52,9 +52,7 @@
       "close": "22:00"
     }
   ],
-  "restDays": [
-    "we"
-  ],
+  "restDays": [],
   "closedDays": [],
   "reservationTemplate": "Hallo {restaurant}, ich möchte gerne einen Tisch reservieren:\n\n👤 Name: {name}\n👥 Personen: {persons}\n📅 Datum: {date}\n🕖 Uhrzeit: {time}\n{note}\nVielen Dank!",
   "reservationTemplate_en": "Hello {restaurant}, I would like to book a table:\n\n👤 Name: {name}\n👥 Guests: {persons}\n📅 Date: {date}\n🕖 Time: {time}\n{note}\nThank you!",
@@ -68,7 +66,7 @@
   "about_nl": "Bij Venezia draait alles om eerlijke, vers bereide gerechten: knapperige pizza uit de steenoven, huisgemaakte soepen en spinaziespätzle, pasta met zeevruchten en sappige klassiekers van de grill.\n\nDaarbij een goed getapt biertje, een glas wijn en tijd voor familie en vrienden – we verheugen ons op uw bezoek.",
   "logo": "/src/assets/images/site/logo.png",
   "heroImage": "/src/assets/images/site/heroImage.png",
-  "aboutImage": "/src/assets/images/site/aboutImage.jpg",
+  "aboutImage": "/src/assets/images/site/aboutImage.jpeg",
   "gallery": [
     {
       "image": "/src/assets/images/gallery/gallery/0/image.jpg",

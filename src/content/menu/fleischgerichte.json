@@ -147,7 +147,7 @@
       "name": "Kebap-Teller",
       "description": "Mit Hühnerfleisch, Pommes oder Reis, Salat und Tzatziki",
       "image": "/src/assets/images/dishes/fleischgerichte/dishes/7/image.jpg",
-      "price": "15,90",
+      "price": "17,90",
       "allergens": [
         "G",
         "N"
