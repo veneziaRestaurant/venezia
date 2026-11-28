@@ -444,6 +444,27 @@
       "description_en": "Tomato sauce, mozzarella, fresh tomatoes and basil",
       "name_nl": "Mozzarella basilico",
       "description_nl": "Tomatensaus, mozzarella, verse tomaten en basilicum"
+    },
+    {
+      "name": "Pizza Burrata",
+      "description": "Knuspriger Pizzateig mit Tomatensauce, Burrata, frischen Cherrytomaten, Rucola und Olivenöl.",
+      "image": "/src/assets/images/dishes/pizza/dishes/20/image.jpeg",
+      "price": "16",
+      "allergens": [
+        "A",
+        "G"
+      ],
+      "tags": [
+        "vegetarian"
+      ],
+      "recommended": false,
+      "soldOut": false,
+      "hidden": false,
+      "name_en": "Pizza Burrata",
+      "description_en": "Crispy pizza dough topped with tomato sauce, burrata, fresh cherry tomatoes, rocket and olive oil.",
+      "name_nl": "Pizza Burrata",
+      "description_nl": "Knapperige pizzabodem met tomatensaus, burrata, verse cherrytomaten, rucola en olijfolie.",
+      "group": "margarita"
     }
   ]
 }
