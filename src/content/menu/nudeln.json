@@ -50,7 +50,7 @@
     {
       "name": "Spaghetti mit Meeresfrüchten",
       "description": "Mit verschiedenen Meeresfrüchten und Tomatensauce",
-      "image": "/src/assets/images/dishes/nudeln/dishes/2/image.jpg",
+      "image": "/src/assets/images/dishes/nudeln/dishes/2/image.jpeg",
       "price": "15,90",
       "allergens": [
         "A",
