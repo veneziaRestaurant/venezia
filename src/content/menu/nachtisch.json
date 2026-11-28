@@ -5,11 +5,10 @@
   "order": 95,
   "hidden": false,
   "kind": "food",
-  "image": "/src/assets/images/categories/nachtisch/image.jpeg",
   "dishes": [
     {
       "name": "Bananensplit",
-      "description": "Köstliches Vanilleeis und Bananenhälften, garniert mit Mandelsplittern, Schokosauce und Schlagsahne.",
+      "description": "Köstliches Vanilleeis und Bananenhälften, garniert mit Mandelsplittern, Schokosauce und Schlagobers.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/0/image.jpeg",
       "price": "8,20",
       "allergens": [
@@ -18,7 +17,9 @@
         "G",
         "H"
       ],
-      "tags": [],
+      "tags": [
+        "vegetarian"
+      ],
       "recommended": true,
       "soldOut": false,
       "hidden": false,
@@ -50,7 +51,7 @@
       "description_nl": "Romig vanille-ijs, verrijkt met flinterdunne, knapperige krokantjes."
     },
     {
-      "name": "Heisse Liebe",
+      "name": "Heiße Liebe",
       "description": "Köstliches Vanilleeis, übergossen mit warmen, marinierten Himbeeren und mit Schlagobers vollendet.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/2/image.jpeg",
       "price": "8,90",
@@ -66,9 +67,9 @@
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Heisse Liebe",
+      "name_en": "Heiße Liebe (Hot Raspberries)",
       "description_en": "Delicious vanilla ice cream topped with warm, marinated raspberries and finished with whipped cream.",
-      "name_nl": "Heisse Liebe",
+      "name_nl": "Heiße Liebe (warme frambozen)",
       "description_nl": "Heerlijk vanille-ijs overgoten met warme, gemarineerde frambozen en afgewerkt met slagroom."
     },
     {
@@ -88,7 +89,7 @@
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Kaiserschmarrn",
+      "name_en": "Kaiserschmarrn (Shredded Pancake)",
       "description_en": "Golden-baked pastry, delicately enhanced with raisins – an imperial delight.",
       "name_nl": "Kaiserschmarrn",
       "description_nl": "Goudbruin gebakken deeg, verfijnd met rozijnen – een keizerlijk genot."
@@ -98,14 +99,21 @@
       "description": "Köstliches Vanilleeis und eisgekühlter Kaffee, garniert mit Schlagobers.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/4/image.jpeg",
       "price": "6,90",
-      "allergens": [],
-      "tags": [],
+      "allergens": [
+        "A",
+        "C",
+        "G",
+        "H"
+      ],
+      "tags": [
+        "vegetarian"
+      ],
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Eiskaffee",
+      "name_en": "Iced Coffee",
       "description_en": "Delicious vanilla ice cream and chilled coffee, topped with whipped cream.",
-      "name_nl": "Eiskaffee",
+      "name_nl": "IJskoffie",
       "description_nl": "Heerlijk vanille-ijs en ijskoude koffie, gegarneerd met slagroom."
     },
     {
@@ -125,9 +133,9 @@
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Kinderbecher",
+      "name_en": "Kids' Ice Cream Sundae",
       "description_en": "For our little guests: Two delicious flavors of ice cream, colorfully and playfully decorated.",
-      "name_nl": "Kinderbecher",
+      "name_nl": "Kinderijsbeker",
       "description_nl": "Voor onze kleine gasten: Twee heerlijke smaken ijs, kleurrijk en vrolijk versierd."
     },
     {
@@ -147,14 +155,14 @@
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Coupe Dänemark",
+      "name_en": "Coupe Denmark",
       "description_en": "Delicious vanilla ice cream with warm chocolate sauce and whipped cream.",
       "name_nl": "Coupe Dänemark",
       "description_nl": "Heerlijk vanille-ijs met warme chocoladesaus en slagroom."
     },
     {
-      "name": "Topfenstrudel",
-      "description": "Typisch österreichische Topfenfülle in knusprigem Teig.",
+      "name": "Apfelstrudel mit Vanilleeis",
+      "description": "Köstlicher Apfelstrudel mit cremigem Vanilleeis – eine echte Gaumenfreude.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/7/image.jpeg",
       "price": "7,20",
       "allergens": [
@@ -169,10 +177,10 @@
       "recommended": true,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Topfenstrudel",
-      "description_en": "Traditional Austrian quark filling wrapped in crispy pastry.",
-      "name_nl": "Topfenstrudel",
-      "description_nl": "Typisch Oostenrijkse kwarkvulling in knapperig deeg."
+      "name_en": "Apple Strudel with Vanilla Ice Cream",
+      "description_en": "Delicious apple strudel with creamy vanilla ice cream – a real treat.",
+      "name_nl": "Appelstrudel met vanille-ijs",
+      "description_nl": "Heerlijke appelstrudel met romig vanille-ijs – een echte traktatie."
     },
     {
       "name": "Topfenstrudel",
