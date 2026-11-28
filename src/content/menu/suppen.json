@@ -30,7 +30,7 @@
     {
       "name": "Knoblauchcremesuppe",
       "description": "Mit Croutons",
-      "image": "/src/assets/images/dishes/suppen/dishes/1/image.jpeg",
+      "image": "/src/assets/images/dishes/suppen/dishes/1/image.jpg",
       "price": "6,90",
       "allergens": [
         "A",

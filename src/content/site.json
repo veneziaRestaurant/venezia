@@ -103,6 +103,10 @@
     {
       "image": "/src/assets/images/gallery/gallery/8/image.jpeg",
       "alt": "Bier"
+    },
+    {
+      "image": "/src/assets/images/gallery/gallery/9/image.jpeg",
+      "alt": "Eingangstür"
     }
   ],
   "colorBrand": "#2b1a12",
