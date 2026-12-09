@@ -16,6 +16,7 @@ const DEFAULT_TEMPLATE: Record<string, string> = {
 
 const config = {
   whatsapp: site.whatsapp,
+  stats: site.statsUrl || '',
   restaurant: site.name,
   template: loc(site, 'reservationTemplate', lang) || site.reservationTemplate || DEFAULT_TEMPLATE[lang] || DEFAULT_TEMPLATE.de,
   locale: LANG_META[lang].locale,
@@ -40,6 +41,7 @@ const config = {
   </div>
   <p class="intro">{t('form.intro')}</p>
   <form class="res-form" data-res-form novalidate>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" data-hp class="hp-field" />
     <div class="field">
       <label for="res-name">{t('form.name')}</label>
       <input id="res-name" name="name" required autocomplete="name" maxlength="60" />
