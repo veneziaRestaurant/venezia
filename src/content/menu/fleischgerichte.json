@@ -2,6 +2,8 @@
   "name": "Hauptgerichte",
   "name_en": "Main courses",
   "name_nl": "Hoofdgerechten",
+  "name_pl": "Dania główne",
+  "name_cs": "Hlavní jídla",
   "order": 70,
   "hidden": false,
   "kind": "food",
@@ -21,7 +23,11 @@
       "name_en": "Mixed Grill Platter",
       "description_en": "Beef, pork and turkey, fries, grilled vegetables and tzatziki",
       "name_nl": "Grillschotel",
-      "description_nl": "Rund, varken en kalkoen, friet, gegrilde groenten en tzatziki"
+      "name_pl": "Talerz grillowy",
+      "name_cs": "Grilovaný talíř",
+      "description_nl": "Rund, varken en kalkoen, friet, gegrilde groenten en tzatziki",
+      "description_pl": "Wołowina, wieprzowina i indyk, frytki, grillowane warzywa i tzatziki",
+      "description_cs": "Hovězí, vepřové a krůtí maso, hranolky, grilovaná zelenina a tzatziki"
     },
     {
       "name": "Wiener Schnitzel von der Pute",
@@ -41,7 +47,11 @@
       "name_en": "Turkey Wiener Schnitzel",
       "description_en": "With fries and cranberry jam",
       "name_nl": "Wienerschnitzel van kalkoen",
-      "description_nl": "Met friet en vossenbessenjam"
+      "name_pl": "Sznycel wiedeński z indyka",
+      "name_cs": "Vídeňský řízek z krůtího masa",
+      "description_nl": "Met friet en vossenbessenjam",
+      "description_pl": "Z frytkami i konfiturą z borówki",
+      "description_cs": "S hranolky a brusinkovým džemem"
     },
     {
       "name": "Cordon bleu von der Pute",
@@ -61,7 +71,11 @@
       "name_en": "Turkey Cordon Bleu",
       "description_en": "Filled with ham and cheese, with fries and cranberry jam",
       "name_nl": "Cordon bleu van kalkoen",
-      "description_nl": "Gevuld met ham en kaas, met friet en vossenbessenjam"
+      "name_pl": "Cordon bleu z indyka",
+      "name_cs": "Krůtí cordon bleu",
+      "description_nl": "Gevuld met ham en kaas, met friet en vossenbessenjam",
+      "description_pl": "Nadziewany szynką i serem, z frytkami i konfiturą z borówki",
+      "description_cs": "Plněný šunkou a sýrem, s hranolky a brusinkovým džemem"
     },
     {
       "name": "Schweinekotelett",
@@ -81,7 +95,11 @@
       "name_en": "Pork Chop",
       "description_en": "With grilled vegetables, corn on the cob and gravy",
       "name_nl": "Varkenskotelet",
-      "description_nl": "Met gegrilde groenten, maiskolf en jus"
+      "name_pl": "Kotlet wieprzowy",
+      "name_cs": "Vepřová kotleta",
+      "description_nl": "Met gegrilde groenten, maiskolf en jus",
+      "description_pl": "Z grillowanymi warzywami, kolbą kukurydzy i sosem pieczeniowym",
+      "description_cs": "S grilovanou zeleninou, kukuřičným klasem a pečeňovou omáčkou"
     },
     {
       "name": "Jägerschnitzel von der Pute",
@@ -101,7 +119,11 @@
       "name_en": "Turkey Schnitzel with Mushroom Sauce",
       "description_en": "With fries, fresh mushrooms and gravy",
       "name_nl": "Kalkoenschnitzel met champignonsaus",
-      "description_nl": "Met friet, verse champignons en jus"
+      "name_pl": "Sznycel myśliwski z indyka (z sosem pieczarkowym)",
+      "name_cs": "Myslivecký krůtí řízek (s houbovou omáčkou)",
+      "description_nl": "Met friet, verse champignons en jus",
+      "description_pl": "Z frytkami, świeżymi pieczarkami i sosem pieczeniowym",
+      "description_cs": "S hranolky, čerstvými žampiony a pečeňovou omáčkou"
     },
     {
       "name": "BBQ-Ribs vom Schwein",
@@ -121,7 +143,11 @@
       "name_en": "BBQ Pork Ribs",
       "description_en": "With corn on the cob, grilled vegetables and barbecue dip",
       "name_nl": "BBQ-spareribs van varkensvlees",
-      "description_nl": "Met maiskolf, gegrilde groenten en barbecuedip"
+      "name_pl": "Żeberka wieprzowe BBQ",
+      "name_cs": "Vepřová žebírka BBQ",
+      "description_nl": "Met maiskolf, gegrilde groenten en barbecuedip",
+      "description_pl": "Z kolbą kukurydzy, grillowanymi warzywami i dipem barbecue",
+      "description_cs": "S kukuřičným klasem, grilovanou zeleninou a barbecue dipem"
     },
     {
       "name": "Gyros-Pita",
@@ -140,7 +166,11 @@
       "name_en": "Gyros Pita",
       "description_en": "With chicken, fries, salad, pickles and garlic sauce",
       "name_nl": "Gyrospita",
-      "description_nl": "Met kip, friet, salade, augurken en knoflooksaus"
+      "name_pl": "Pita gyros",
+      "name_cs": "Gyros v pitě",
+      "description_nl": "Met kip, friet, salade, augurken en knoflooksaus",
+      "description_pl": "Z kurczakiem, frytkami, sałatą, ogórkami konserwowymi i sosem czosnkowym",
+      "description_cs": "S kuřecím masem, hranolky, salátem, kyselými okurkami a česnekovou omáčkou"
     },
     {
       "name": "Kebap-Teller",
@@ -158,7 +188,11 @@
       "name_en": "Kebab Plate",
       "description_en": "With chicken, fries or rice, salad and tzatziki",
       "name_nl": "Kebabschotel",
-      "description_nl": "Met kip, friet of rijst, salade en tzatziki"
+      "name_pl": "Talerz kebab",
+      "name_cs": "Kebab na talíři",
+      "description_nl": "Met kip, friet of rijst, salade en tzatziki",
+      "description_pl": "Z kurczakiem, frytkami lub ryżem, sałatką i tzatziki",
+      "description_cs": "S kuřecím masem, hranolky nebo rýží, salátem a tzatziki"
     },
     {
       "name": "Zwiebelrostbraten",
@@ -177,7 +211,11 @@
       "name_en": "Roast Beef with Onions",
       "description_en": "With beef, fried potatoes, green beans with bacon and gravy",
       "name_nl": "Rosbief met gebakken uien",
-      "description_nl": "Met rundvlees, gebakken aardappelen, sperziebonen met spek en jus"
+      "name_pl": "Pieczeń wołowa z cebulką",
+      "name_cs": "Hovězí roštěná s cibulkou",
+      "description_nl": "Met rundvlees, gebakken aardappelen, sperziebonen met spek en jus",
+      "description_pl": "Z wołowiną, smażonymi ziemniakami, fasolką z boczkiem i sosem pieczeniowym",
+      "description_cs": "S hovězím masem, opékanými bramborami, fazolkami se slaninou a pečeňovou omáčkou"
     },
     {
       "name": "Rumpsteak",
@@ -197,7 +235,11 @@
       "name_en": "Rump Steak",
       "description_en": "With potato wedges, grilled vegetables and pepper sauce",
       "name_nl": "Rumpsteak",
-      "description_nl": "Met aardappelpartjes, gegrilde groenten en pepersaus"
+      "name_pl": "Rumsztyk",
+      "name_cs": "Rumpsteak",
+      "description_nl": "Met aardappelpartjes, gegrilde groenten en pepersaus",
+      "description_pl": "Z ziemniaczanymi łódeczkami, grillowanymi warzywami i sosem pieprzowym",
+      "description_cs": "S americkými bramborami, grilovanou zeleninou a pepřovou omáčkou"
     },
     {
       "name": "Falafel Teller",
@@ -214,7 +256,11 @@
       "name_en": "Falafel Plate",
       "description_en": "Falafel with hummus and salad.",
       "name_nl": "Falafelschotel",
-      "description_nl": "Falafel met hummus en salade."
+      "name_pl": "Talerz falafel",
+      "name_cs": "Falafel na talíři",
+      "description_nl": "Falafel met hummus en salade.",
+      "description_pl": "Falafel z hummusem i sałatką.",
+      "description_cs": "Falafel s hummusem a salátem."
     },
     {
       "name": "Schweinemedaillons",
@@ -229,7 +275,11 @@
       "name_en": "Pork Medallions",
       "description_en": "Tender pork medallions, pan-seared to perfection and served with a delicious sauce.",
       "name_nl": "Varkensmedaillons",
-      "description_nl": "Malse varkensmedaillons, sappig gebakken en geserveerd met een heerlijke saus."
+      "name_pl": "Medaliony wieprzowe",
+      "name_cs": "Vepřové medailonky",
+      "description_nl": "Malse varkensmedaillons, sappig gebakken en geserveerd met een heerlijke saus.",
+      "description_pl": "Delikatne medaliony wieprzowe, soczyście usmażone i podane z pysznym sosem.",
+      "description_cs": "Jemné vepřové medailonky, šťavnatě opečené a podávané s lahodnou omáčkou."
     }
   ]
 }

@@ -2,6 +2,8 @@
   "name": "Spirituosen & Longdrinks",
   "name_en": "Spirits & long drinks",
   "name_nl": "Sterke drank & longdrinks",
+  "name_pl": "Alkohole i longdrinki",
+  "name_cs": "Lihoviny a longdrinky",
   "order": 140,
   "hidden": false,
   "kind": "drinks",
@@ -18,9 +20,13 @@
       "hidden": false,
       "name_en": "Obstler (fruit brandy)",
       "name_nl": "Obstler (vruchtenbrandewijn)",
+      "name_pl": "Obstler (wódka owocowa)",
+      "name_cs": "Obstler (ovocná pálenka)",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Williams",
@@ -34,9 +40,13 @@
       "hidden": false,
       "name_en": "Williams (pear brandy)",
       "name_nl": "Williams (perenbrandewijn)",
+      "name_pl": "Williams (wódka gruszkowa)",
+      "name_cs": "Williams (hruškovice)",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Marille",
@@ -50,9 +60,13 @@
       "hidden": false,
       "name_en": "Marille (apricot brandy)",
       "name_nl": "Marille (abrikozenbrandewijn)",
+      "name_pl": "Marille (wódka morelowa)",
+      "name_cs": "Marille (meruňkovice)",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Jägermeister",
@@ -66,9 +80,13 @@
       "hidden": false,
       "name_en": "Jägermeister",
       "name_nl": "Jägermeister",
+      "name_pl": "Jägermeister",
+      "name_cs": "Jägermeister",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Ramazzotti",
@@ -82,9 +100,13 @@
       "hidden": false,
       "name_en": "Ramazzotti",
       "name_nl": "Ramazzotti",
+      "name_pl": "Ramazzotti",
+      "name_cs": "Ramazzotti",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Averna",
@@ -98,9 +120,13 @@
       "hidden": false,
       "name_en": "Averna",
       "name_nl": "Averna",
+      "name_pl": "Averna",
+      "name_cs": "Averna",
       "group": "Schnäpse & Liköre",
       "group_en": "Spirits & liqueurs",
-      "group_nl": "Sterke drank & likeuren"
+      "group_nl": "Sterke drank & likeuren",
+      "group_pl": "Wódki i likiery",
+      "group_cs": "Pálenky a likéry"
     },
     {
       "name": "Campari Orange",
@@ -114,9 +140,13 @@
       "hidden": false,
       "name_en": "Campari orange",
       "name_nl": "Campari orange",
+      "name_pl": "Campari z sokiem pomarańczowym",
+      "name_cs": "Campari s pomerančovým džusem",
       "group": "Aperitifs & Klassiker",
       "group_en": "Aperitifs & classics",
-      "group_nl": "Aperitieven & klassiekers"
+      "group_nl": "Aperitieven & klassiekers",
+      "group_pl": "Aperitify i klasyki",
+      "group_cs": "Aperitivy a klasika"
     },
     {
       "name": "Campari Soda",
@@ -130,9 +160,13 @@
       "hidden": false,
       "name_en": "Campari soda",
       "name_nl": "Campari soda",
+      "name_pl": "Campari z wodą sodową",
+      "name_cs": "Campari se sodou",
       "group": "Aperitifs & Klassiker",
       "group_en": "Aperitifs & classics",
-      "group_nl": "Aperitieven & klassiekers"
+      "group_nl": "Aperitieven & klassiekers",
+      "group_pl": "Aperitify i klasyki",
+      "group_cs": "Aperitivy a klasika"
     },
     {
       "name": "Gin Tonic",
@@ -146,9 +180,13 @@
       "hidden": false,
       "name_en": "Gin and tonic",
       "name_nl": "Gin-tonic",
+      "name_pl": "Gin z tonikiem",
+      "name_cs": "Gin s tonikem",
       "group": "Aperitifs & Klassiker",
       "group_en": "Aperitifs & classics",
-      "group_nl": "Aperitieven & klassiekers"
+      "group_nl": "Aperitieven & klassiekers",
+      "group_pl": "Aperitify i klasyki",
+      "group_cs": "Aperitivy a klasika"
     },
     {
       "name": "Martini Bianco",
@@ -162,9 +200,13 @@
       "hidden": false,
       "name_en": "Martini Bianco",
       "name_nl": "Martini Bianco",
+      "name_pl": "Martini Bianco",
+      "name_cs": "Martini Bianco",
       "group": "Aperitifs & Klassiker",
       "group_en": "Aperitifs & classics",
-      "group_nl": "Aperitieven & klassiekers"
+      "group_nl": "Aperitieven & klassiekers",
+      "group_pl": "Aperitify i klasyki",
+      "group_cs": "Aperitivy a klasika"
     },
     {
       "name": "Jacky Cola",
@@ -178,9 +220,13 @@
       "hidden": false,
       "name_en": "Jacky Cola",
       "name_nl": "Jacky Cola",
+      "name_pl": "Jacky Cola",
+      "name_cs": "Jacky Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Jacky Bull",
@@ -194,9 +240,13 @@
       "hidden": false,
       "name_en": "Jacky Bull",
       "name_nl": "Jacky Bull",
+      "name_pl": "Jacky Bull",
+      "name_cs": "Jacky Bull",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Cola Rum",
@@ -210,9 +260,13 @@
       "hidden": false,
       "name_en": "Cola Rum",
       "name_nl": "Cola-rum",
+      "name_pl": "Cola z rumem",
+      "name_cs": "Cola s rumem",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Bacardi Cola",
@@ -226,9 +280,13 @@
       "hidden": false,
       "name_en": "Bacardi Cola",
       "name_nl": "Bacardi Cola",
+      "name_pl": "Bacardi Cola",
+      "name_cs": "Bacardi Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Bacardi Bull",
@@ -242,9 +300,13 @@
       "hidden": false,
       "name_en": "Bacardi Bull",
       "name_nl": "Bacardi Bull",
+      "name_pl": "Bacardi Bull",
+      "name_cs": "Bacardi Bull",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Vodka Cola",
@@ -258,9 +320,13 @@
       "hidden": false,
       "name_en": "Vodka Cola",
       "name_nl": "Wodka-cola",
+      "name_pl": "Vodka Cola",
+      "name_cs": "Vodka Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Vodka Bull",
@@ -274,9 +340,13 @@
       "hidden": false,
       "name_en": "Vodka Bull",
       "name_nl": "Wodka Bull",
+      "name_pl": "Vodka Bull",
+      "name_cs": "Vodka Bull",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Eristoff Cola",
@@ -290,9 +360,13 @@
       "hidden": false,
       "name_en": "Eristoff Cola",
       "name_nl": "Eristoff Cola",
+      "name_pl": "Eristoff Cola",
+      "name_cs": "Eristoff Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Eristoff Bull",
@@ -306,9 +380,13 @@
       "hidden": false,
       "name_en": "Eristoff Bull",
       "name_nl": "Eristoff Bull",
+      "name_pl": "Eristoff Bull",
+      "name_cs": "Eristoff Bull",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Malibu Cola",
@@ -322,9 +400,13 @@
       "hidden": false,
       "name_en": "Malibu Cola",
       "name_nl": "Malibu Cola",
+      "name_pl": "Malibu Cola",
+      "name_cs": "Malibu Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Malibu Orange",
@@ -338,9 +420,13 @@
       "hidden": false,
       "name_en": "Malibu Orange",
       "name_nl": "Malibu Orange",
+      "name_pl": "Malibu Orange",
+      "name_cs": "Malibu Orange",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Chivas Regal Cola",
@@ -354,9 +440,13 @@
       "hidden": false,
       "name_en": "Chivas Regal Cola",
       "name_nl": "Chivas Regal Cola",
+      "name_pl": "Chivas Regal Cola",
+      "name_cs": "Chivas Regal Cola",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Chivas Regal Bull",
@@ -370,9 +460,13 @@
       "hidden": false,
       "name_en": "Chivas Regal Bull",
       "name_nl": "Chivas Regal Bull",
+      "name_pl": "Chivas Regal Bull",
+      "name_cs": "Chivas Regal Bull",
       "group": "Longdrinks",
       "group_en": "Long drinks",
-      "group_nl": "Longdrinks"
+      "group_nl": "Longdrinks",
+      "group_pl": "Longdrinki",
+      "group_cs": "Longdrinky"
     },
     {
       "name": "Tequila",
@@ -386,9 +480,13 @@
       "hidden": false,
       "name_en": "Tequila",
       "name_nl": "Tequila",
+      "name_pl": "Tequila",
+      "name_cs": "Tequila",
       "group": "Weitere Spirituosen",
       "group_en": "More spirits",
-      "group_nl": "Overige sterke drank"
+      "group_nl": "Overige sterke drank",
+      "group_pl": "Inne alkohole",
+      "group_cs": "Další lihoviny"
     },
     {
       "name": "Raki",
@@ -402,9 +500,13 @@
       "hidden": false,
       "name_en": "Raki",
       "name_nl": "Raki",
+      "name_pl": "Raki",
+      "name_cs": "Raki",
       "group": "Weitere Spirituosen",
       "group_en": "More spirits",
-      "group_nl": "Overige sterke drank"
+      "group_nl": "Overige sterke drank",
+      "group_pl": "Inne alkohole",
+      "group_cs": "Další lihoviny"
     },
     {
       "name": "Baileys",
@@ -420,9 +522,13 @@
       "hidden": false,
       "name_en": "Baileys",
       "name_nl": "Baileys",
+      "name_pl": "Baileys",
+      "name_cs": "Baileys",
       "group": "Weitere Spirituosen",
       "group_en": "More spirits",
-      "group_nl": "Overige sterke drank"
+      "group_nl": "Overige sterke drank",
+      "group_pl": "Inne alkohole",
+      "group_cs": "Další lihoviny"
     }
   ]
 }

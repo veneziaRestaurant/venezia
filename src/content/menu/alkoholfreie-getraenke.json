@@ -2,6 +2,8 @@
   "name": "Alkoholfreie Getränke",
   "name_en": "Soft drinks",
   "name_nl": "Frisdranken",
+  "name_pl": "Napoje bezalkoholowe",
+  "name_cs": "Nealkoholické nápoje",
   "order": 100,
   "hidden": false,
   "kind": "drinks",
@@ -20,9 +22,13 @@
       "hidden": false,
       "name_en": "Coke",
       "name_nl": "Cola",
+      "name_pl": "Coke",
+      "name_cs": "Coke",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Coca-Cola light",
@@ -38,9 +44,13 @@
       "hidden": false,
       "name_en": "Coke light",
       "name_nl": "Cola light",
+      "name_pl": "Coke light",
+      "name_cs": "Coke light",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Cola mit Orangenlimonade",
@@ -56,9 +66,13 @@
       "hidden": false,
       "name_en": "Cola with orange lemonade",
       "name_nl": "Cola met sinas",
+      "name_pl": "Cola z oranżadą",
+      "name_cs": "Cola s pomerančovou limonádou",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Almdudler",
@@ -74,9 +88,13 @@
       "hidden": false,
       "name_en": "Almdudler (herbal lemonade)",
       "name_nl": "Almdudler (kruidenlimonade)",
+      "name_pl": "Almdudler (lemoniada ziołowa)",
+      "name_cs": "Almdudler (bylinná limonáda)",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Fanta",
@@ -92,9 +110,13 @@
       "hidden": false,
       "name_en": "Fanta",
       "name_nl": "Fanta",
+      "name_pl": "Fanta",
+      "name_cs": "Fanta",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Sprite",
@@ -110,9 +132,13 @@
       "hidden": false,
       "name_en": "Sprite",
       "name_nl": "Sprite",
+      "name_pl": "Sprite",
+      "name_cs": "Sprite",
       "group": "Limonaden",
       "group_en": "Soft drinks",
-      "group_nl": "Frisdranken"
+      "group_nl": "Frisdranken",
+      "group_pl": "Lemoniady",
+      "group_cs": "Limonády"
     },
     {
       "name": "Eistee Pfirsich",
@@ -126,9 +152,13 @@
       "hidden": false,
       "name_en": "Peach iced tea",
       "name_nl": "IJsthee perzik",
+      "name_pl": "Mrożona herbata brzoskwiniowa",
+      "name_cs": "Ledový čaj broskev",
       "group": "Eistee",
       "group_en": "Iced tea",
-      "group_nl": "IJsthee"
+      "group_nl": "IJsthee",
+      "group_pl": "Mrożona herbata",
+      "group_cs": "Ledový čaj"
     },
     {
       "name": "Eistee Zitrone",
@@ -142,9 +172,13 @@
       "hidden": false,
       "name_en": "Lemon iced tea",
       "name_nl": "IJsthee citroen",
+      "name_pl": "Mrożona herbata cytrynowa",
+      "name_cs": "Ledový čaj citron",
       "group": "Eistee",
       "group_en": "Iced tea",
-      "group_nl": "IJsthee"
+      "group_nl": "IJsthee",
+      "group_pl": "Mrożona herbata",
+      "group_cs": "Ledový čaj"
     },
     {
       "name": "Soda",
@@ -160,9 +194,13 @@
       "hidden": false,
       "name_en": "Soda water",
       "name_nl": "Spuitwater",
+      "name_pl": "Woda sodowa",
+      "name_cs": "Sodovka",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Soda Zitrone",
@@ -178,9 +216,13 @@
       "hidden": false,
       "name_en": "Soda water with lemon",
       "name_nl": "Spuitwater met citroen",
+      "name_pl": "Woda sodowa z cytryną",
+      "name_cs": "Sodovka s citronem",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Mineralwasser still",
@@ -194,9 +236,13 @@
       "hidden": false,
       "name_en": "Still mineral water",
       "name_nl": "Mineraalwater zonder koolzuur",
+      "name_pl": "Woda mineralna niegazowana",
+      "name_cs": "Minerální voda neperlivá",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Mineralwasser prickelnd",
@@ -210,9 +256,13 @@
       "hidden": false,
       "name_en": "Sparkling mineral water",
       "name_nl": "Mineraalwater met koolzuur",
+      "name_pl": "Woda mineralna gazowana",
+      "name_cs": "Minerální voda perlivá",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Tonic Wasser",
@@ -226,9 +276,13 @@
       "hidden": false,
       "name_en": "Tonic water",
       "name_nl": "Tonic",
+      "name_pl": "Tonik",
+      "name_cs": "Tonik",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Bitter Lemon",
@@ -242,9 +296,13 @@
       "hidden": false,
       "name_en": "Bitter lemon",
       "name_nl": "Bitter lemon",
+      "name_pl": "Bitter lemon",
+      "name_cs": "Bitter lemon",
       "group": "Wasser & Erfrischungen",
       "group_en": "Water & refreshments",
-      "group_nl": "Water & verfrissingen"
+      "group_nl": "Water & verfrissingen",
+      "group_pl": "Woda i napoje orzeźwiające",
+      "group_cs": "Voda a osvěžení"
     },
     {
       "name": "Apfelsaft",
@@ -260,9 +318,13 @@
       "hidden": false,
       "name_en": "Apple juice",
       "name_nl": "Appelsap",
+      "name_pl": "Sok jabłkowy",
+      "name_cs": "Jablečný džus",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     },
     {
       "name": "Orangensaft",
@@ -278,9 +340,13 @@
       "hidden": false,
       "name_en": "Orange juice",
       "name_nl": "Sinaasappelsap",
+      "name_pl": "Sok pomarańczowy",
+      "name_cs": "Pomerančový džus",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     },
     {
       "name": "Johannisbeersaft",
@@ -296,9 +362,13 @@
       "hidden": false,
       "name_en": "Currant juice",
       "name_nl": "Bessensap",
+      "name_pl": "Sok porzeczkowy",
+      "name_cs": "Rybízový džus",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     },
     {
       "name": "Mangosaft",
@@ -314,9 +384,13 @@
       "hidden": false,
       "name_en": "Mango juice",
       "name_nl": "Mangosap",
+      "name_pl": "Sok z mango",
+      "name_cs": "Mangový džus",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     },
     {
       "name": "Skiwasser",
@@ -332,9 +406,13 @@
       "hidden": false,
       "name_en": "Skiwasser (raspberry-lemon drink)",
       "name_nl": "Skiwasser (framboos-citroendrank)",
+      "name_pl": "Skiwasser (napój malinowo-cytrynowy)",
+      "name_cs": "Skiwasser (malinovo-citronový nápoj)",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     },
     {
       "name": "Saft gespritzt mit Leitungswasser",
@@ -350,9 +428,13 @@
       "hidden": false,
       "name_en": "Juice with tap water",
       "name_nl": "Sap met kraanwater",
+      "name_pl": "Sok rozcieńczony wodą z kranu",
+      "name_cs": "Džus ředěný vodou z kohoutku",
       "group": "Säfte",
       "group_en": "Juices",
-      "group_nl": "Sappen"
+      "group_nl": "Sappen",
+      "group_pl": "Soki",
+      "group_cs": "Džusy"
     }
   ]
 }

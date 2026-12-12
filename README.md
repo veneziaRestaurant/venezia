@@ -1,6 +1,6 @@
 # Venezia – Webseite & digitale Speisekarte
 
-Statische, sehr schnelle Webseite (gehostet auf **GitHub Pages**) mit Speisekarte (DE/EN/NL), Suche, Filtern, Allergenen und
+Statische, sehr schnelle Webseite (gehostet auf **GitHub Pages**) mit Speisekarte (DE/EN/NL/PL/CS), Suche, Filtern, Allergenen und
 Tischreservierung per WhatsApp. Gepflegt wird über eine Admin-Oberfläche **ohne Code** (Bedienoberfläche auf Arabisch) mit Button **„Veröffentlichen“** (🚀) zum sofortigen Online-Stellen.
 
 ---
@@ -29,7 +29,7 @@ und richtet fehlende Programme selbst ein. Für Entwickler geht weiterhin `npm r
 
 ### Neue Kategorie
 1. **Kategorien & Gerichte** → **Add** (oben).
-2. Name (DE/EN/NL) und **Reihenfolge** eintragen (10, 20, 30 … – kleinere Zahl = weiter oben).
+2. Name (DE/EN/NL/PL/CS) und **Reihenfolge** eintragen (10, 20, 30 … – kleinere Zahl = weiter oben).
 3. Art wählen: Speisen oder Getränke. Kategoriebild leer lassen: das Banner wird automatisch aus den Gerichtefotos zusammengesetzt (⭐ Empfehlungen zuerst).
 4. Gerichte hinzufügen wie oben → **Speichern** → **Veröffentlichen**.
 5. Ausblenden statt löschen: Häkchen **Kategorie ausblenden**.
@@ -94,7 +94,7 @@ Details und alle offenen Fragen stehen in **[docs/PDF-PRUEFUNG.md](docs/PDF-PRUE
 
 **Was diese Seite besser macht:** Fotos und Kategorie-Bilder, Volltextsuche (findet auch „mushroom"),
 Filter (vegetarisch, scharf, Empfehlungen, *ohne* bestimmte Allergene), Allergene direkt am Gericht
-antippbar, „Jetzt geöffnet"-Anzeige, Reservierungsformular mit Ruhetag-Erkennung, DE/EN/NL,
+antippbar, „Jetzt geöffnet"-Anzeige, Reservierungsformular mit Ruhetag-Erkennung, DE/EN/NL/PL/CS,
 Hell/Dunkel-Modus, druckbarer QR-Code, Schema.org-Speisekarte für Google.
 
 ## Entscheidung: Keystatic (Git-basiert) statt Decap oder Supabase
@@ -141,8 +141,8 @@ src/content/site.json          ← Restaurantdaten (EINZIGE Stelle für WhatsApp
 src/content/menu/*.json        ← je Kategorie eine Datei mit allen Gerichten
 src/assets/images/…            ← Bilder (werden automatisch optimiert)
 src/components/                ← Bausteine der Seite (Hero, Menu, DishItem, …)
-src/i18n/ui.ts                 ← Texte der Oberfläche in DE/EN/NL
-src/pages/                     ← /, /en/, /nl/, /impressum/, /datenschutz/, /qr/
+src/i18n/ui.ts                 ← Texte der Oberfläche in DE/EN/NL/PL/CS
+src/pages/                     ← /, /en/, /nl/, /pl/, /cs/, /impressum/, /datenschutz/, /qr/
 scripts/validate-content.mjs   ← Inhaltsprüfung vor jedem Build
 Venezia-Admin.cmd              ← Doppelklick-Starter für den Admin (Windows; .command = Mac)
 Venezia-Admin-Einrichten.cmd   ← Einrichtung auf einem neuen PC (Git/Node installieren, Projekt laden)
@@ -211,5 +211,5 @@ zeigt sie wie auf GitHub unter `localhost:4321/venezia/`.
 - Bei jedem Preis ein „+“ → Artikel landet im Warenkorb (Button unten rechts mit Anzahl und Summe).
 - Warenkorb: Menge ändern, **Abholen** oder **Vor Ort essen**, Name, Datum, Uhrzeit (nur innerhalb der Öffnungszeiten, nicht an Ruhetagen/geschlossenen Tagen), Anmerkung.
 - **Per WhatsApp bestellen** öffnet WhatsApp mit fertiger Bestellung an die Nummer aus `site.json`. Bezahlung nur an der Kasse.
-- Admin → Restaurant-Daten: **🛒 Bestellung aktivieren** (aus = keine „+“-Buttons, kein Warenkorb) und Nachrichtenvorlage DE/EN/NL.
+- Admin → Restaurant-Daten: **🛒 Bestellung aktivieren** (aus = keine „+“-Buttons, kein Warenkorb) und Nachrichtenvorlage DE/EN/NL/PL/CS.
 

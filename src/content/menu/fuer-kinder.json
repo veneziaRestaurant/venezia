@@ -2,6 +2,8 @@
   "name": "Kindergerichte",
   "name_en": "Kids' menu",
   "name_nl": "Kindermenu",
+  "name_pl": "Dla dzieci",
+  "name_cs": "Dětská jídla",
   "order": 80,
   "hidden": false,
   "kind": "food",
@@ -27,7 +29,11 @@
       "name_en": "Kids Margherita",
       "description_en": "Tomato sauce and mozzarella",
       "name_nl": "Kindermargherita",
-      "description_nl": "Tomatensaus en mozzarella"
+      "name_pl": "Margherita dla dzieci",
+      "name_cs": "Dětská Margherita",
+      "description_nl": "Tomatensaus en mozzarella",
+      "description_pl": "Sos pomidorowy i mozzarella",
+      "description_cs": "Rajčatová omáčka a mozzarella"
     },
     {
       "name": "Kinder Spaghetti Bolognese",
@@ -44,7 +50,9 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Kids Spaghetti Bolognese",
-      "name_nl": "Kinderspaghetti bolognese"
+      "name_nl": "Kinderspaghetti bolognese",
+      "name_pl": "Spaghetti bolognese dla dzieci",
+      "name_cs": "Dětské špagety Bolognese"
     },
     {
       "name": "Kinder Spaghetti mit Tomatensauce",
@@ -63,7 +71,9 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Kids Spaghetti with Tomato Sauce",
-      "name_nl": "Kinderspaghetti met tomatensaus"
+      "name_nl": "Kinderspaghetti met tomatensaus",
+      "name_pl": "Spaghetti z sosem pomidorowym dla dzieci",
+      "name_cs": "Dětské špagety s rajčatovou omáčkou"
     },
     {
       "name": "Kinder Wiener Schnitzel von der Pute",
@@ -80,7 +90,9 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Kids Turkey Wiener Schnitzel",
-      "name_nl": "Kinderwienerschnitzel van kalkoen"
+      "name_nl": "Kinderwienerschnitzel van kalkoen",
+      "name_pl": "Sznycel wiedeński z indyka dla dzieci",
+      "name_cs": "Dětský vídeňský řízek z krůtího masa"
     },
     {
       "name": "Chicken Wings",
@@ -99,7 +111,11 @@
       "name_en": "Chicken Wings",
       "description_en": "With fries, ketchup and sweet chili sauce",
       "name_nl": "Kippenvleugels",
-      "description_nl": "Met friet, ketchup en zoete chilisaus"
+      "name_pl": "Skrzydełka z kurczaka",
+      "name_cs": "Kuřecí křídla",
+      "description_nl": "Met friet, ketchup en zoete chilisaus",
+      "description_pl": "Z frytkami, ketchupem i słodkim sosem chili",
+      "description_cs": "S hranolky, kečupem a sladkou chilli omáčkou"
     },
     {
       "name": "Chicken Nuggets",
@@ -118,7 +134,11 @@
       "name_en": "Chicken Nuggets",
       "description_en": "With fries and ketchup",
       "name_nl": "Kipnuggets",
-      "description_nl": "Met friet en ketchup"
+      "name_pl": "Nuggetsy z kurczaka",
+      "name_cs": "Kuřecí nugety",
+      "description_nl": "Met friet en ketchup",
+      "description_pl": "Z frytkami i ketchupem",
+      "description_cs": "S hranolky a kečupem"
     }
   ]
 }
